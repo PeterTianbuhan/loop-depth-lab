@@ -1,0 +1,805 @@
+{
+  "seed": 42,
+  "items": [
+    {
+      "id": "countdown_00",
+      "task": "countdown",
+      "numbers": [
+        10,
+        9,
+        5,
+        2
+      ],
+      "target": 26,
+      "prompt": "Countdown puzzle: use the integers [10, 9, 5, 2] exactly once each, using only +, -, *, / and parentheses, to make exactly 26. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((2 + (5 + 10)) + 9)"
+    },
+    {
+      "id": "countdown_01",
+      "task": "countdown",
+      "numbers": [
+        18,
+        9,
+        8,
+        2
+      ],
+      "target": 18,
+      "prompt": "Countdown puzzle: use the integers [18, 9, 8, 2] exactly once each, using only +, -, *, / and parentheses, to make exactly 18. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(18 / ((2 + 8) - 9))"
+    },
+    {
+      "id": "countdown_02",
+      "task": "countdown",
+      "numbers": [
+        12,
+        10,
+        8,
+        6
+      ],
+      "target": 156,
+      "prompt": "Countdown puzzle: use the integers [12, 10, 8, 6] exactly once each, using only +, -, *, / and parentheses, to make exactly 156. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((10 * 6) + (12 * 8))"
+    },
+    {
+      "id": "countdown_03",
+      "task": "countdown",
+      "numbers": [
+        19,
+        16,
+        14,
+        5
+      ],
+      "target": 16,
+      "prompt": "Countdown puzzle: use the integers [19, 16, 14, 5] exactly once each, using only +, -, *, / and parentheses, to make exactly 16. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(((5 + 16) + 14) - 19)"
+    },
+    {
+      "id": "countdown_04",
+      "task": "countdown",
+      "numbers": [
+        11,
+        9,
+        5,
+        4
+      ],
+      "target": 491,
+      "prompt": "Countdown puzzle: use the integers [11, 9, 5, 4] exactly once each, using only +, -, *, / and parentheses, to make exactly 491. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(((11 * 5) * 9) - 4)"
+    },
+    {
+      "id": "countdown_05",
+      "task": "countdown",
+      "numbers": [
+        10,
+        9,
+        7,
+        4
+      ],
+      "target": 65,
+      "prompt": "Countdown puzzle: use the integers [10, 9, 7, 4] exactly once each, using only +, -, *, / and parentheses, to make exactly 65. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((10 * 7) + (4 - 9))"
+    },
+    {
+      "id": "countdown_06",
+      "task": "countdown",
+      "numbers": [
+        15,
+        10,
+        9,
+        6
+      ],
+      "target": -22,
+      "prompt": "Countdown puzzle: use the integers [15, 10, 9, 6] exactly once each, using only +, -, *, / and parentheses, to make exactly -22. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(9 - ((15 + 10) + 6))"
+    },
+    {
+      "id": "countdown_07",
+      "task": "countdown",
+      "numbers": [
+        15,
+        11,
+        7,
+        5
+      ],
+      "target": -163,
+      "prompt": "Countdown puzzle: use the integers [15, 11, 7, 5] exactly once each, using only +, -, *, / and parentheses, to make exactly -163. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((7 - (11 * 15)) - 5)"
+    },
+    {
+      "id": "countdown_08",
+      "task": "countdown",
+      "numbers": [
+        18,
+        13,
+        7,
+        2
+      ],
+      "target": -10,
+      "prompt": "Countdown puzzle: use the integers [18, 13, 7, 2] exactly once each, using only +, -, *, / and parentheses, to make exactly -10. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(2 - ((18 - 13) + 7))"
+    },
+    {
+      "id": "countdown_09",
+      "task": "countdown",
+      "numbers": [
+        19,
+        14,
+        11,
+        8
+      ],
+      "target": 219,
+      "prompt": "Countdown puzzle: use the integers [19, 14, 11, 8] exactly once each, using only +, -, *, / and parentheses, to make exactly 219. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(19 + (8 * (14 + 11)))"
+    },
+    {
+      "id": "countdown_10",
+      "task": "countdown",
+      "numbers": [
+        20,
+        19,
+        18,
+        9
+      ],
+      "target": -179,
+      "prompt": "Countdown puzzle: use the integers [20, 19, 18, 9] exactly once each, using only +, -, *, / and parentheses, to make exactly -179. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(19 - (18 + (9 * 20)))"
+    },
+    {
+      "id": "countdown_11",
+      "task": "countdown",
+      "numbers": [
+        17,
+        10,
+        8,
+        6
+      ],
+      "target": 51,
+      "prompt": "Countdown puzzle: use the integers [17, 10, 8, 6] exactly once each, using only +, -, *, / and parentheses, to make exactly 51. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((8 + 10) * (17 / 6))"
+    },
+    {
+      "id": "countdown_12",
+      "task": "countdown",
+      "numbers": [
+        20,
+        16,
+        15,
+        3
+      ],
+      "target": -24,
+      "prompt": "Countdown puzzle: use the integers [20, 16, 15, 3] exactly once each, using only +, -, *, / and parentheses, to make exactly -24. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(((15 - 16) - 3) - 20)"
+    },
+    {
+      "id": "countdown_13",
+      "task": "countdown",
+      "numbers": [
+        19,
+        16,
+        15,
+        6
+      ],
+      "target": 56,
+      "prompt": "Countdown puzzle: use the integers [19, 16, 15, 6] exactly once each, using only +, -, *, / and parentheses, to make exactly 56. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(19 + (15 + (6 + 16)))"
+    },
+    {
+      "id": "countdown_14",
+      "task": "countdown",
+      "numbers": [
+        16,
+        15,
+        11,
+        10
+      ],
+      "target": 186,
+      "prompt": "Countdown puzzle: use the integers [16, 15, 11, 10] exactly once each, using only +, -, *, / and parentheses, to make exactly 186. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((15 + 11) + (16 * 10))"
+    },
+    {
+      "id": "countdown_15",
+      "task": "countdown",
+      "numbers": [
+        20,
+        9,
+        4,
+        3
+      ],
+      "target": 15,
+      "prompt": "Countdown puzzle: use the integers [20, 9, 4, 3] exactly once each, using only +, -, *, / and parentheses, to make exactly 15. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((20 * 9) / (4 * 3))"
+    },
+    {
+      "id": "countdown_16",
+      "task": "countdown",
+      "numbers": [
+        16,
+        12,
+        11,
+        6
+      ],
+      "target": 50,
+      "prompt": "Countdown puzzle: use the integers [16, 12, 11, 6] exactly once each, using only +, -, *, / and parentheses, to make exactly 50. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((11 * (12 - 6)) - 16)"
+    },
+    {
+      "id": "countdown_17",
+      "task": "countdown",
+      "numbers": [
+        20,
+        13,
+        9,
+        4
+      ],
+      "target": 63,
+      "prompt": "Countdown puzzle: use the integers [20, 13, 9, 4] exactly once each, using only +, -, *, / and parentheses, to make exactly 63. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(((4 * 13) + 20) - 9)"
+    },
+    {
+      "id": "countdown_18",
+      "task": "countdown",
+      "numbers": [
+        19,
+        10,
+        6,
+        5
+      ],
+      "target": 57,
+      "prompt": "Countdown puzzle: use the integers [19, 10, 6, 5] exactly once each, using only +, -, *, / and parentheses, to make exactly 57. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(((5 * 19) / 10) * 6)"
+    },
+    {
+      "id": "countdown_19",
+      "task": "countdown",
+      "numbers": [
+        6,
+        5,
+        4,
+        3
+      ],
+      "target": 23,
+      "prompt": "Countdown puzzle: use the integers [6, 5, 4, 3] exactly once each, using only +, -, *, / and parentheses, to make exactly 23. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((5 + 6) + (3 * 4))"
+    },
+    {
+      "id": "countdown_20",
+      "task": "countdown",
+      "numbers": [
+        18,
+        15,
+        12,
+        4
+      ],
+      "target": 90,
+      "prompt": "Countdown puzzle: use the integers [18, 15, 12, 4] exactly once each, using only +, -, *, / and parentheses, to make exactly 90. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(((4 * 15) / 12) * 18)"
+    },
+    {
+      "id": "countdown_21",
+      "task": "countdown",
+      "numbers": [
+        20,
+        16,
+        15,
+        12
+      ],
+      "target": 30,
+      "prompt": "Countdown puzzle: use the integers [20, 16, 15, 12] exactly once each, using only +, -, *, / and parentheses, to make exactly 30. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((15 / 16) * (12 + 20))"
+    },
+    {
+      "id": "countdown_22",
+      "task": "countdown",
+      "numbers": [
+        20,
+        17,
+        9,
+        6
+      ],
+      "target": 73,
+      "prompt": "Countdown puzzle: use the integers [20, 17, 9, 6] exactly once each, using only +, -, *, / and parentheses, to make exactly 73. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((17 * 6) - (9 + 20))"
+    },
+    {
+      "id": "countdown_23",
+      "task": "countdown",
+      "numbers": [
+        20,
+        11,
+        5,
+        2
+      ],
+      "target": 47,
+      "prompt": "Countdown puzzle: use the integers [20, 11, 5, 2] exactly once each, using only +, -, *, / and parentheses, to make exactly 47. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(5 + (20 + (11 * 2)))"
+    },
+    {
+      "id": "countdown_24",
+      "task": "countdown",
+      "numbers": [
+        16,
+        15,
+        7,
+        6
+      ],
+      "target": 239,
+      "prompt": "Countdown puzzle: use the integers [16, 15, 7, 6] exactly once each, using only +, -, *, / and parentheses, to make exactly 239. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((16 * 15) + (6 - 7))"
+    },
+    {
+      "id": "countdown_25",
+      "task": "countdown",
+      "numbers": [
+        19,
+        16,
+        10,
+        9
+      ],
+      "target": -63,
+      "prompt": "Countdown puzzle: use the integers [19, 16, 10, 9] exactly once each, using only +, -, *, / and parentheses, to make exactly -63. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((10 - 19) * (16 - 9))"
+    },
+    {
+      "id": "countdown_26",
+      "task": "countdown",
+      "numbers": [
+        19,
+        15,
+        13,
+        12
+      ],
+      "target": 212,
+      "prompt": "Countdown puzzle: use the integers [19, 15, 13, 12] exactly once each, using only +, -, *, / and parentheses, to make exactly 212. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((19 + 13) + (15 * 12))"
+    },
+    {
+      "id": "countdown_27",
+      "task": "countdown",
+      "numbers": [
+        19,
+        18,
+        8,
+        7
+      ],
+      "target": -69,
+      "prompt": "Countdown puzzle: use the integers [19, 18, 8, 7] exactly once each, using only +, -, *, / and parentheses, to make exactly -69. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(19 - (8 * (18 - 7)))"
+    },
+    {
+      "id": "countdown_28",
+      "task": "countdown",
+      "numbers": [
+        11,
+        10,
+        6,
+        2
+      ],
+      "target": 198,
+      "prompt": "Countdown puzzle: use the integers [11, 10, 6, 2] exactly once each, using only +, -, *, / and parentheses, to make exactly 198. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((6 + (10 + 2)) * 11)"
+    },
+    {
+      "id": "countdown_29",
+      "task": "countdown",
+      "numbers": [
+        20,
+        15,
+        11,
+        3
+      ],
+      "target": -13,
+      "prompt": "Countdown puzzle: use the integers [20, 15, 11, 3] exactly once each, using only +, -, *, / and parentheses, to make exactly -13. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((15 - 11) + (3 - 20))"
+    },
+    {
+      "id": "countdown_30",
+      "task": "countdown",
+      "numbers": [
+        15,
+        10,
+        8,
+        5
+      ],
+      "target": -40,
+      "prompt": "Countdown puzzle: use the integers [15, 10, 8, 5] exactly once each, using only +, -, *, / and parentheses, to make exactly -40. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((5 + 15) * (8 - 10))"
+    },
+    {
+      "id": "countdown_31",
+      "task": "countdown",
+      "numbers": [
+        19,
+        11,
+        10,
+        6
+      ],
+      "target": 63,
+      "prompt": "Countdown puzzle: use the integers [19, 11, 10, 6] exactly once each, using only +, -, *, / and parentheses, to make exactly 63. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(19 + (11 * (10 - 6)))"
+    },
+    {
+      "id": "countdown_32",
+      "task": "countdown",
+      "numbers": [
+        17,
+        12,
+        10,
+        4
+      ],
+      "target": 218,
+      "prompt": "Countdown puzzle: use the integers [17, 12, 10, 4] exactly once each, using only +, -, *, / and parentheses, to make exactly 218. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((12 * 17) + (10 + 4))"
+    },
+    {
+      "id": "countdown_33",
+      "task": "countdown",
+      "numbers": [
+        18,
+        13,
+        11,
+        3
+      ],
+      "target": -13,
+      "prompt": "Countdown puzzle: use the integers [18, 13, 11, 3] exactly once each, using only +, -, *, / and parentheses, to make exactly -13. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(((13 - 11) - 18) + 3)"
+    },
+    {
+      "id": "countdown_34",
+      "task": "countdown",
+      "numbers": [
+        17,
+        14,
+        9,
+        6
+      ],
+      "target": -58,
+      "prompt": "Countdown puzzle: use the integers [17, 14, 9, 6] exactly once each, using only +, -, *, / and parentheses, to make exactly -58. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((17 + 9) - (6 * 14))"
+    },
+    {
+      "id": "countdown_35",
+      "task": "countdown",
+      "numbers": [
+        14,
+        13,
+        11,
+        9
+      ],
+      "target": -132,
+      "prompt": "Countdown puzzle: use the integers [14, 13, 11, 9] exactly once each, using only +, -, *, / and parentheses, to make exactly -132. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((9 + 13) - (14 * 11))"
+    },
+    {
+      "id": "countdown_36",
+      "task": "countdown",
+      "numbers": [
+        19,
+        12,
+        9,
+        2
+      ],
+      "target": 24,
+      "prompt": "Countdown puzzle: use the integers [19, 12, 9, 2] exactly once each, using only +, -, *, / and parentheses, to make exactly 24. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(((2 + 12) - 9) + 19)"
+    },
+    {
+      "id": "countdown_37",
+      "task": "countdown",
+      "numbers": [
+        17,
+        15,
+        10,
+        5
+      ],
+      "target": 90,
+      "prompt": "Countdown puzzle: use the integers [17, 15, 10, 5] exactly once each, using only +, -, *, / and parentheses, to make exactly 90. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(5 + ((15 - 10) * 17))"
+    },
+    {
+      "id": "countdown_38",
+      "task": "countdown",
+      "numbers": [
+        20,
+        19,
+        13,
+        3
+      ],
+      "target": 17,
+      "prompt": "Countdown puzzle: use the integers [20, 19, 13, 3] exactly once each, using only +, -, *, / and parentheses, to make exactly 17. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "(13 + ((20 - 19) + 3))"
+    },
+    {
+      "id": "countdown_39",
+      "task": "countdown",
+      "numbers": [
+        12,
+        9,
+        8,
+        6
+      ],
+      "target": -27,
+      "prompt": "Countdown puzzle: use the integers [12, 9, 8, 6] exactly once each, using only +, -, *, / and parentheses, to make exactly -27. Think through the search, then finish with one line exactly in the form `Answer: <expression>`. The expression must not include an equals sign.",
+      "reference": "((9 - (6 * 8)) + 12)"
+    },
+    {
+      "id": "logic_00",
+      "task": "logic",
+      "family": "inverse_percent_operations",
+      "prompt": "A price is first increased by 25%, and the increased price is then decreased by 20%. After those two percentage changes, a fixed service fee of 9 is added, giving a final amount of 133. All intermediate amounts are exact integers. Working backward through every operation, what was the price immediately after the increase but before the decrease? Give one exact integer.",
+      "answer": 155
+    },
+    {
+      "id": "logic_01",
+      "task": "logic",
+      "family": "three_digit_constraints",
+      "prompt": "A three-digit positive integer has hundreds digit greater than its units digit. The sum of its three digits is 12. Swapping only the hundreds and units digits changes the value of the integer by 396 in absolute value. Additionally, the tens digit equals the positive difference between the hundreds digit and the units digit. Using all of these constraints together, what is the original three-digit integer? Give one exact integer.",
+      "answer": 642
+    },
+    {
+      "id": "logic_02",
+      "task": "logic",
+      "family": "inverse_percent_operations",
+      "prompt": "A price is first increased by 40%, and the increased price is then decreased by 25%. After those two percentage changes, a fixed service fee of 47 is added, giving a final amount of 635. All intermediate amounts are exact integers. Working backward through every operation, what was the price immediately after the increase but before the decrease? Give one exact integer.",
+      "answer": 784
+    },
+    {
+      "id": "logic_03",
+      "task": "logic",
+      "family": "inverse_percent_operations",
+      "prompt": "A price is first increased by 25%, and the increased price is then decreased by 20%. After those two percentage changes, a fixed service fee of 28 is added, giving a final amount of 292. All intermediate amounts are exact integers. Working backward through every operation, what was the price immediately after the increase but before the decrease? Give one exact integer.",
+      "answer": 330
+    },
+    {
+      "id": "logic_04",
+      "task": "logic",
+      "family": "three_variable_constraints",
+      "prompt": "A collection has junior, senior, and staff volunteers. Altogether there are 97 objects. The first count equals 2 times the second count +6. Separately, the third count is -4 plus 2 times the second count. Using the total and both ratio constraints, how many objects are in the first and third groups combined? Give one exact integer.",
+      "answer": 78
+    },
+    {
+      "id": "logic_05",
+      "task": "logic",
+      "family": "bounded_remainder_search",
+      "prompt": "A positive integer N lies between 22 and 38 inclusive. When N is divided by 7, the remainder is 6; when N is divided by 5, the remainder is 4. As a final cross-check, the sum of the decimal digits of N is 7. The interval is narrow, so checking the few arithmetic-progression candidates systematically is appropriate. What is N? Give one exact integer.",
+      "answer": 34
+    },
+    {
+      "id": "logic_06",
+      "task": "logic",
+      "family": "three_variable_constraints",
+      "prompt": "A collection has red, blue, and green tokens. Altogether there are 163 objects. The first count equals 3 times the second count +7. Separately, the third count is 5 less than the first count. Using the total and both ratio constraints, how many objects are in the first and third groups combined? Give one exact integer.",
+      "answer": 141
+    },
+    {
+      "id": "logic_07",
+      "task": "logic",
+      "family": "three_digit_constraints",
+      "prompt": "A three-digit positive integer has hundreds digit greater than its units digit. The sum of its three digits is 4. Swapping only the hundreds and units digits changes the value of the integer by 198 in absolute value. Additionally, the tens digit equals the ones digit of the sum of the hundreds digit and the units digit. Using all of these constraints together, what is the original three-digit integer? Give one exact integer.",
+      "answer": 220
+    },
+    {
+      "id": "logic_08",
+      "task": "logic",
+      "family": "three_digit_constraints",
+      "prompt": "A three-digit positive integer has hundreds digit greater than its units digit. The sum of its three digits is 19. Swapping only the hundreds and units digits changes the value of the integer by 396 in absolute value. Additionally, the tens digit equals the ones digit of the product of the hundreds digit and the units digit. Using all of these constraints together, what is the original three-digit integer? Give one exact integer.",
+      "answer": 955
+    },
+    {
+      "id": "logic_09",
+      "task": "logic",
+      "family": "three_variable_constraints",
+      "prompt": "A collection has red, blue, and green tokens. Altogether there are 87 objects. The first count equals 2 times the second count -8. Separately, the third count is 12 less than the first count. Using the total and both ratio constraints, how many objects are in the first and third groups combined? Give one exact integer.",
+      "answer": 64
+    },
+    {
+      "id": "logic_10",
+      "task": "logic",
+      "family": "three_digit_constraints",
+      "prompt": "A three-digit positive integer has hundreds digit greater than its units digit. The sum of its three digits is 12. Swapping only the hundreds and units digits changes the value of the integer by 594 in absolute value. Additionally, the tens digit equals the positive difference between the hundreds digit and the units digit. Using all of these constraints together, what is the original three-digit integer? Give one exact integer.",
+      "answer": 660
+    },
+    {
+      "id": "logic_11",
+      "task": "logic",
+      "family": "three_variable_constraints",
+      "prompt": "A collection has red, blue, and green tokens. Altogether there are 113 objects. The first count equals 2 times the second count -2. Separately, the third count is 28 less than the first count. Using the total and both ratio constraints, how many objects are in the first and third groups combined? Give one exact integer.",
+      "answer": 84
+    },
+    {
+      "id": "logic_12",
+      "task": "logic",
+      "family": "inverse_percent_operations",
+      "prompt": "A price is first increased by 25%, and the increased price is then decreased by 20%. After those two percentage changes, a fixed service fee of 42 is added, giving a final amount of 342. All intermediate amounts are exact integers. Working backward through every operation, what was the price immediately after the increase but before the decrease? Give one exact integer.",
+      "answer": 375
+    },
+    {
+      "id": "logic_13",
+      "task": "logic",
+      "family": "three_digit_constraints",
+      "prompt": "A three-digit positive integer has hundreds digit smaller than its units digit. The sum of its three digits is 18. Swapping only the hundreds and units digits changes the value of the integer by 396 in absolute value. Additionally, the tens digit equals the positive difference between the hundreds digit and the units digit. Using all of these constraints together, what is the original three-digit integer? Give one exact integer.",
+      "answer": 549
+    },
+    {
+      "id": "logic_14",
+      "task": "logic",
+      "family": "three_variable_constraints",
+      "prompt": "A collection has small, medium, and large boxes. Altogether there are 104 objects. The first count equals 3 times the second count +2. Separately, the third count is +11 plus 3 times the second count. Using the total and both ratio constraints, how many objects are in the first and third groups combined? Give one exact integer.",
+      "answer": 91
+    },
+    {
+      "id": "logic_15",
+      "task": "logic",
+      "family": "bounded_remainder_search",
+      "prompt": "A positive integer N lies between 39 and 57 inclusive. When N is divided by 7, the remainder is 1; when N is divided by 3, the remainder is 1. As a final cross-check, the sum of the decimal digits of N is 7. The interval is narrow, so checking the few arithmetic-progression candidates systematically is appropriate. What is N? Give one exact integer.",
+      "answer": 43
+    },
+    {
+      "id": "logic_16",
+      "task": "logic",
+      "family": "three_digit_constraints",
+      "prompt": "A three-digit positive integer has hundreds digit greater than its units digit. The sum of its three digits is 8. Swapping only the hundreds and units digits changes the value of the integer by 198 in absolute value. Additionally, the tens digit equals the ones digit of the sum of the hundreds digit and the units digit. Using all of these constraints together, what is the original three-digit integer? Give one exact integer.",
+      "answer": 341
+    },
+    {
+      "id": "logic_17",
+      "task": "logic",
+      "family": "inverse_percent_operations",
+      "prompt": "A price is first increased by 25%, and the increased price is then decreased by 40%. After those two percentage changes, a fixed service fee of 39 is added, giving a final amount of 111. All intermediate amounts are exact integers. Working backward through every operation, what was the original price? Give one exact integer.",
+      "answer": 96
+    },
+    {
+      "id": "logic_18",
+      "task": "logic",
+      "family": "three_variable_constraints",
+      "prompt": "A collection has junior, senior, and staff volunteers. Altogether there are 67 objects. The first count equals 3 times the second count -12. Separately, the third count is 14 less than the first count. Using the total and both ratio constraints, how many objects are in the first and third groups combined? Give one exact integer.",
+      "answer": 52
+    },
+    {
+      "id": "logic_19",
+      "task": "logic",
+      "family": "bounded_remainder_search",
+      "prompt": "A positive integer N lies between 105 and 118 inclusive. When N is divided by 3, the remainder is 2; when N is divided by 5, the remainder is 3. As a final cross-check, the sum of the decimal digits of N is 5. The interval is narrow, so checking the few arithmetic-progression candidates systematically is appropriate. What is N? Give one exact integer.",
+      "answer": 113
+    },
+    {
+      "id": "logic_20",
+      "task": "logic",
+      "family": "inverse_percent_operations",
+      "prompt": "A price is first increased by 40%, and the increased price is then decreased by 25%. After those two percentage changes, a fixed service fee of 37 is added, giving a final amount of 142. All intermediate amounts are exact integers. Working backward through every operation, what was the original price? Give one exact integer.",
+      "answer": 100
+    },
+    {
+      "id": "logic_21",
+      "task": "logic",
+      "family": "bounded_remainder_search",
+      "prompt": "A positive integer N lies between 121 and 139 inclusive. When N is divided by 7, the remainder is 4; when N is divided by 4, the remainder is 2. As a final cross-check, the sum of the decimal digits of N is 4. The interval is narrow, so checking the few arithmetic-progression candidates systematically is appropriate. What is N? Give one exact integer.",
+      "answer": 130
+    },
+    {
+      "id": "logic_22",
+      "task": "logic",
+      "family": "inverse_percent_operations",
+      "prompt": "A price is first increased by 25%, and the increased price is then decreased by 40%. After those two percentage changes, a fixed service fee of 43 is added, giving a final amount of 385. All intermediate amounts are exact integers. Working backward through every operation, what was the price immediately after the increase but before the decrease? Give one exact integer.",
+      "answer": 570
+    },
+    {
+      "id": "logic_23",
+      "task": "logic",
+      "family": "three_digit_constraints",
+      "prompt": "A three-digit positive integer has hundreds digit greater than its units digit. The sum of its three digits is 14. Swapping only the hundreds and units digits changes the value of the integer by 693 in absolute value. Additionally, the tens digit equals the positive difference between the hundreds digit and the units digit. Using all of these constraints together, what is the original three-digit integer? Give one exact integer.",
+      "answer": 770
+    },
+    {
+      "id": "logic_24",
+      "task": "logic",
+      "family": "three_digit_constraints",
+      "prompt": "A three-digit positive integer has hundreds digit smaller than its units digit. The sum of its three digits is 15. Swapping only the hundreds and units digits changes the value of the integer by 99 in absolute value. Additionally, the tens digit equals the ones digit of the product of the hundreds digit and the units digit. Using all of these constraints together, what is the original three-digit integer? Give one exact integer.",
+      "answer": 627
+    },
+    {
+      "id": "logic_25",
+      "task": "logic",
+      "family": "bounded_remainder_search",
+      "prompt": "A positive integer N lies between 93 and 112 inclusive. When N is divided by 7, the remainder is 6; when N is divided by 8, the remainder is 1. As a final cross-check, the sum of the decimal digits of N is 16. The interval is narrow, so checking the few arithmetic-progression candidates systematically is appropriate. What is N? Give one exact integer.",
+      "answer": 97
+    },
+    {
+      "id": "logic_26",
+      "task": "logic",
+      "family": "three_variable_constraints",
+      "prompt": "A collection has red, blue, and green tokens. Altogether there are 146 objects. The first count equals 2 times the second count -7. Separately, the third count is +3 plus 3 times the second count. Using the total and both ratio constraints, how many objects are in the first and third groups combined? Give one exact integer.",
+      "answer": 121
+    },
+    {
+      "id": "logic_27",
+      "task": "logic",
+      "family": "three_digit_constraints",
+      "prompt": "A three-digit positive integer has hundreds digit greater than its units digit. The sum of its three digits is 12. Swapping only the hundreds and units digits changes the value of the integer by 396 in absolute value. Additionally, the tens digit equals the positive difference between the hundreds digit and the units digit. Using all of these constraints together, what is the original three-digit integer? Give one exact integer.",
+      "answer": 642
+    },
+    {
+      "id": "logic_28",
+      "task": "logic",
+      "family": "three_variable_constraints",
+      "prompt": "A collection has red, blue, and green tokens. Altogether there are 176 objects. The first count equals 2 times the second count +12. Separately, the third count is +2 plus 3 times the second count. Using the total and both ratio constraints, how many objects are in the first and third groups combined? Give one exact integer.",
+      "answer": 149
+    },
+    {
+      "id": "logic_29",
+      "task": "logic",
+      "family": "three_variable_constraints",
+      "prompt": "A collection has small, medium, and large boxes. Altogether there are 174 objects. The first count equals 2 times the second count -5. Separately, the third count is +4 plus 2 times the second count. Using the total and both ratio constraints, how many objects are in the first and third groups combined? Give one exact integer.",
+      "answer": 139
+    },
+    {
+      "id": "logic_30",
+      "task": "logic",
+      "family": "bounded_remainder_search",
+      "prompt": "A positive integer N lies between 72 and 89 inclusive. When N is divided by 5, the remainder is 1; when N is divided by 4, the remainder is 1. As a final cross-check, the sum of the decimal digits of N is 9. The interval is narrow, so checking the few arithmetic-progression candidates systematically is appropriate. What is N? Give one exact integer.",
+      "answer": 81
+    },
+    {
+      "id": "logic_31",
+      "task": "logic",
+      "family": "bounded_remainder_search",
+      "prompt": "A positive integer N lies between 106 and 119 inclusive. When N is divided by 5, the remainder is 2; when N is divided by 3, the remainder is 1. As a final cross-check, the sum of the decimal digits of N is 4. The interval is narrow, so checking the few arithmetic-progression candidates systematically is appropriate. What is N? Give one exact integer.",
+      "answer": 112
+    },
+    {
+      "id": "logic_32",
+      "task": "logic",
+      "family": "bounded_remainder_search",
+      "prompt": "A positive integer N lies between 38 and 51 inclusive. When N is divided by 8, the remainder is 4; when N is divided by 5, the remainder is 4. As a final cross-check, the sum of the decimal digits of N is 8. The interval is narrow, so checking the few arithmetic-progression candidates systematically is appropriate. What is N? Give one exact integer.",
+      "answer": 44
+    },
+    {
+      "id": "logic_33",
+      "task": "logic",
+      "family": "three_digit_constraints",
+      "prompt": "A three-digit positive integer has hundreds digit smaller than its units digit. The sum of its three digits is 10. Swapping only the hundreds and units digits changes the value of the integer by 297 in absolute value. Additionally, the tens digit equals the positive difference between the hundreds digit and the units digit. Using all of these constraints together, what is the original three-digit integer? Give one exact integer.",
+      "answer": 235
+    },
+    {
+      "id": "logic_34",
+      "task": "logic",
+      "family": "bounded_remainder_search",
+      "prompt": "A positive integer N lies between 98 and 115 inclusive. When N is divided by 5, the remainder is 1; when N is divided by 4, the remainder is 3. As a final cross-check, the sum of the decimal digits of N is 3. The interval is narrow, so checking the few arithmetic-progression candidates systematically is appropriate. What is N? Give one exact integer.",
+      "answer": 111
+    },
+    {
+      "id": "logic_35",
+      "task": "logic",
+      "family": "inverse_percent_operations",
+      "prompt": "A price is first increased by 25%, and the increased price is then decreased by 40%. After those two percentage changes, a fixed service fee of 11 is added, giving a final amount of 188. All intermediate amounts are exact integers. Working backward through every operation, what was the original price? Give one exact integer.",
+      "answer": 236
+    },
+    {
+      "id": "logic_36",
+      "task": "logic",
+      "family": "inverse_percent_operations",
+      "prompt": "A price is first increased by 25%, and the increased price is then decreased by 20%. After those two percentage changes, a fixed service fee of 15 is added, giving a final amount of 291. All intermediate amounts are exact integers. Working backward through every operation, what was the original price? Give one exact integer.",
+      "answer": 276
+    },
+    {
+      "id": "logic_37",
+      "task": "logic",
+      "family": "three_variable_constraints",
+      "prompt": "A collection has red, blue, and green tokens. Altogether there are 61 objects. The first count equals 3 times the second count +11. Separately, the third count is 17 less than the first count. Using the total and both ratio constraints, how many objects are in the first and third groups combined? Give one exact integer.",
+      "answer": 53
+    },
+    {
+      "id": "logic_38",
+      "task": "logic",
+      "family": "inverse_percent_operations",
+      "prompt": "A price is first increased by 25%, and the increased price is then decreased by 40%. After those two percentage changes, a fixed service fee of 18 is added, giving a final amount of 465. All intermediate amounts are exact integers. Working backward through every operation, what was the original price? Give one exact integer.",
+      "answer": 596
+    },
+    {
+      "id": "logic_39",
+      "task": "logic",
+      "family": "bounded_remainder_search",
+      "prompt": "A positive integer N lies between 125 and 138 inclusive. When N is divided by 3, the remainder is 2; when N is divided by 5, the remainder is 1. As a final cross-check, the sum of the decimal digits of N is 5. The interval is narrow, so checking the few arithmetic-progression candidates systematically is appropriate. What is N? Give one exact integer.",
+      "answer": 131
+    }
+  ]
+}
